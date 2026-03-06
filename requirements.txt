@@ -1,0 +1,5 @@
+langchain
+langchain-community
+opensearch-py 
+sentence-transformers
+langchain-huggingface
